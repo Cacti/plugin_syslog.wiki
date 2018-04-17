@@ -1,22 +1,26 @@
-There are two options for the users to chose
+# Initial Setup
+There are two supported database configurations for using the syslog plugin.  The internal database will use the main cacti configuration settings to obtain the database connection.  The external database requires that all database parameters are edited and set though the database can reside on the same server as cacti's database.
 
-1.- Use Cacti database
+### Use the internal cacti database
+In this setup you only need to make sure that the following is set within the syslog `config.php` file.  Note, do not edit the cacti configuration file.
 
-On this setup you want to make sure that the following options is set to true on your config.php
+```php
+$use_cacti_db = true;
+```
 
-`$use_cacti_db = true;`
+### Use Syslog external database
+To make use of an external database either local or remote, make sure you set `$use_cacti_db` to false and specify the database connection details.  The default connection settings are shown below and should be edited within the syslog config.php
 
-2.- Use Syslog external database
+```php
+$use_cacti_db = false;
 
-To make use of an external database either local or remote, make sure you set the following settings on your config.php
+if (!$use_cacti_db) {
+        $syslogdb_type     = 'mysql';
+        $syslogdb_default  = 'syslog';
+        $syslogdb_hostname = 'localhost';
+        $syslogdb_username = 'cactiuser';
+        $syslogdb_password = 'cactiuser';
+        $syslogdb_port     = 3306;```
+```
 
-`$use_cacti_db = false;`
-
-}else{
-        $syslogdb_type     = $database_type;
-        $syslogdb_default  = $database_default;
-        $syslogdb_hostname = $database_hostname;
-        $syslogdb_username = $database_username;
-        $syslogdb_password = $database_password;
-        $syslogdb_port     = $database_port;
-}
+Again, do not edit the Cacti configuration file.
