@@ -1,4 +1,4 @@
-# Initial Setup
+# Configuring the database
 There are two supported database configurations for using the syslog plugin.  The internal database will use the main cacti configuration settings to obtain the database connection.  The external database requires that all database parameters are edited and set though the database can reside on the same server as cacti's database.
 
 ### Use the internal cacti database
