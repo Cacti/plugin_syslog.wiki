@@ -4,7 +4,7 @@ This section covers some general installation instructions for plugins.
 
 ## Requirements
 
-No other requirements than SNMP read community
+Requires rsyslog or syslog-ng to be installed and running.
 
 ###
 Download latest version from [github](https://github.com/Cacti/plugin_syslog),
