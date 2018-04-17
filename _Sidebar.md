@@ -2,4 +2,4 @@
 
 [Installation](https://github.com/cacti/plugin_syslog/wiki/Installation)
 
-  * [Setup](https://github.com/cacti/plugin_syslog/wiki/Setup)
+  * [Database Setup](https://github.com/cacti/plugin_syslog/wiki/Database-Setup)
