@@ -15,9 +15,10 @@ For using syslog-ng on you system, you ned doing next steps (this is true for th
 3. Create config file - `nano /etc/syslog-ng/conf.d/cacti.conf`
 4. Write the following configuration text to the file, make corrections in config text for the database login\password and e.t.
 
+`
  # syslog-ng log source
  source s_net {network(port(514) transport(udp));};	#may be you want change the Port
-`
+
  # syslog-ng log destination - in base Cacti
  destination d_mysql{
     sql(
@@ -37,7 +38,7 @@ For using syslog-ng on you system, you ned doing next steps (this is true for th
 
  # Action for syslog-ng - put the log in destination`
  log {source(s_net);  destination(d_mysql);};`
-`
+
 
 This example will work if
 - in the syslog_plugin settings you have set - use the cacti database
