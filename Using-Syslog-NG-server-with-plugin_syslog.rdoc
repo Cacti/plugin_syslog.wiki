@@ -10,9 +10,9 @@ As a result, I started looking for another log collector. Most of all I liked "s
 Administration Guide for syslog-ng  [PDF](https://www.syslog-ng.com/technical-documents/download/downloads?id=6115964)
 
 For using syslog-ng on you system, you ned doing next steps (this is true for the Debian 11 or Ubuntu 20.04.3 LTS)
-1. Setup the syslog-ng - `apt install syslog-ng`
-2. Setup the MySQL module for syslog-ng - `apt-get install libdbd-mysql`
-3. Create config file - `nano /etc/syslog-ng/conf.d/cacti.conf`
+1. Setup the syslog-ng - apt install syslog-ng
+2. Setup the MySQL module for syslog-ng - apt-get install libdbd-mysql
+3. Create config file - nano /etc/syslog-ng/conf.d/cacti.conf
 4. Write the following configuration text to the file, make corrections in config text for the database login\password and e.t.
 
 
