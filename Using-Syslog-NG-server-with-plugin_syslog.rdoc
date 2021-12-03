@@ -42,4 +42,4 @@ For using syslog-ng on you system, you ned doing next steps (this is true for th
 
 This example will work if
 - in the syslog_plugin settings you have set - use the cacti database
-- if you collect logs via the network to your Cacti server
+- if you collect logs via the network to your Cacti server.
